@@ -1,23 +1,17 @@
 ### 🚀 Introduction
-Brain4J is a lightweight and flexible library for creating and training machine learning models.  
-If you are new to the project, start with the [introduction](https://github.com/xEcho1337/brain4j/wiki/Introduction).
+Brain4J is a lightweight, minimal, and flexible Java library designed to simplify the creation, training and usage of machine learning models. It provides an efficient and simple approach to integrating AI into your Java applications, without unnecessary complexity.
 
-### 📌 Installation
-Learn how to install Brain4J in your project by following the [installation guide](https://github.com/xEcho1337/brain4j/wiki/Installation).
+### ❓ Why Use Brain4J?
 
-### 📖 Documentation
-Here are some useful sections of the wiki:
+- You need a **lightweight** ML library that runs efficiently on Java.
+- You want to **train and use models** with minimal setup.
+- You require an **open-source** framework that is easy to extend and modify.
 
-- [Introduction](https://github.com/xEcho1337/brain4j/wiki/Introduction)
-- [Installation](https://github.com/xEcho1337/brain4j/wiki/Installation)
-- [Getting Started](https://github.com/xEcho1337/brain4j/wiki/Getting-Started)
-- [Architecture](https://github.com/xEcho1337/brain4j/wiki/Architecture)
-- [Advanced Usage](https://github.com/xEcho1337/brain4j/wiki/Advanced-Usage)
-- [Examples & Use Cases](https://github.com/xEcho1337/brain4j/wiki/Examples)
-- [Benchmark & Performance](https://github.com/xEcho1337/brain4j/wiki/Benchmark)
-- [Contributing](https://github.com/xEcho1337/brain4j/wiki/Contributing)
-- [FAQ & Troubleshooting](https://github.com/xEcho1337/brain4j/wiki/FAQ)
-- [License & Credits](https://github.com/xEcho1337/brain4j/wiki/License)
+### 📚 Next Steps
+
+- **Install Brain4J**: Follow the [Installation Guide](https://github.com/xEcho1337/brain4j/wiki/Installation).
+- **Start Using Brain4J**: Learn the basics with the [Getting Started Guide](https://github.com/xEcho1337/brain4j/wiki/Getting-Started).
+- **Explore Advanced Features**: Check out the [Advanced Usage](https://github.com/xEcho1337/brain4j/wiki/Advanced-Usage) section.
 
 ### 🔗 Useful Links
 - [GitHub Repository](https://github.com/xEcho1337/brain4j)
@@ -26,4 +20,4 @@ Here are some useful sections of the wiki:
 - [Contact](https://github.com/xEcho1337/brain4j/wiki/Contact)
 
 ### 📢 Contribute
-Brain4J is an open-source project! If you want to contribute, check out the [Contributing Guide](https://github.com/xEcho1337/brain4j/wiki/Contributing).
+Brain4J is an open-source project. If you would like to contribute, check out the [Contributing Guide](https://github.com/xEcho1337/brain4j/wiki/Contributing).
