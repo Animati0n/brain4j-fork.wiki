@@ -1,7 +1,6 @@
 ## Documentation
 
 * [[Home]]
-* [[Introduction]]
 * [[Installation]]
 * [[Getting-Started]]
 * [[Architecture]]
