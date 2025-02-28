@@ -7,7 +7,7 @@ Before installing Brain4J, make sure you have:
 
 ### ⚙️ Installation Methods
 
-### 1️⃣ **Using Gradle**
+#### 1️⃣ **Using Gradle**
 
 Add the following to your `build.gradle` file:
 
