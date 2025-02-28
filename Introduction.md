@@ -17,7 +17,7 @@ It provides an efficient and flexible approach to integrating AI into your Java 
 - You want to **train and use models** with minimal setup.
 - You require an **open-source** framework that is easy to extend and modify.
 
-### 🚀 Next Steps
+### 📚 Next Steps
 
 - **Install Brain4J**: Follow the [Installation Guide](https://github.com/xEcho1337/brain4j/wiki/Installation).
 - **Start Using Brain4J**: Learn the basics with the [Getting Started Guide](https://github.com/xEcho1337/brain4j/wiki/Getting-Started).
