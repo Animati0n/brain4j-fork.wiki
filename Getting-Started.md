@@ -1,6 +1,6 @@
 This guide will walk you through the basic features of **Brain4J**, from setting up your first model to making predictions.
 
-### 🏗️ Creating Your First Model
+## 🏗️ Creating Your First Model
 
 Let's create a simple model to simulate the XOR operator.
 
