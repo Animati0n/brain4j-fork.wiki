@@ -58,6 +58,6 @@ double loss = model.evaluate(dataSet);
 System.out.println("Loss: " + loss);
 ```
 
-### 📚 Next Steps
+## 📚 Next Steps
 
 - Explore Features: Check out [Advanced Usage](https://github.com/xEcho1337/brain4j/wiki/Advanced-Usage).
