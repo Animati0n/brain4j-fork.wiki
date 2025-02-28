@@ -1,6 +1,3 @@
-## Brain4J Wiki
-Welcome to the official **Brain4J** documentation, a machine learning framework for Java.
-
 ### 🚀 Introduction
 Brain4J is a lightweight and flexible library for creating and training machine learning models.  
 If you are new to the project, start with the [introduction](https://github.com/xEcho1337/brain4j/wiki/Introduction).
