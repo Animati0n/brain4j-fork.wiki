@@ -11,16 +11,16 @@ Learn how to install Brain4J in your project by following the [installation guid
 ### 📖 Documentation
 Here are some useful sections of the wiki:
 
-- [📌 Introduction](https://github.com/xEcho1337/brain4j/wiki/Introduction)
-- [⚙️ Installation](https://github.com/xEcho1337/brain4j/wiki/Installation)
-- [🚀 Getting Started](https://github.com/xEcho1337/brain4j/wiki/Getting-Started)
-- [🛠️ Architecture](https://github.com/xEcho1337/brain4j/wiki/Architecture)
-- [🎯 Advanced Usage](https://github.com/xEcho1337/brain4j/wiki/Advanced-Usage)
-- [🔍 Examples & Use Cases](https://github.com/xEcho1337/brain4j/wiki/Examples)
-- [📊 Benchmark & Performance](https://github.com/xEcho1337/brain4j/wiki/Benchmark)
-- [🤝 Contributing](https://github.com/xEcho1337/brain4j/wiki/Contributing)
-- [💡 FAQ & Troubleshooting](https://github.com/xEcho1337/brain4j/wiki/FAQ)
-- [📜 License & Credits](https://github.com/xEcho1337/brain4j/wiki/License)
+- [Introduction](https://github.com/xEcho1337/brain4j/wiki/Introduction)
+- [Installation](https://github.com/xEcho1337/brain4j/wiki/Installation)
+- [Getting Started](https://github.com/xEcho1337/brain4j/wiki/Getting-Started)
+- [Architecture](https://github.com/xEcho1337/brain4j/wiki/Architecture)
+- [Advanced Usage](https://github.com/xEcho1337/brain4j/wiki/Advanced-Usage)
+- [Examples & Use Cases](https://github.com/xEcho1337/brain4j/wiki/Examples)
+- [Benchmark & Performance](https://github.com/xEcho1337/brain4j/wiki/Benchmark)
+- [Contributing](https://github.com/xEcho1337/brain4j/wiki/Contributing)
+- [FAQ & Troubleshooting](https://github.com/xEcho1337/brain4j/wiki/FAQ)
+- [License & Credits](https://github.com/xEcho1337/brain4j/wiki/License)
 
 ### 🔗 Useful Links
 - 📂 [GitHub Repository](https://github.com/xEcho1337/brain4j)
