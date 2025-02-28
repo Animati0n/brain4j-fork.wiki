@@ -1,7 +1,6 @@
 This guide will walk you through the basic features of **Brain4J**, from setting up your first model to making predictions.
 
 ## 🏗️ Creating Your First Model
-
 Let's create a simple model to simulate the XOR operator.
 
 ### 1️⃣ Set Up Your Project
@@ -22,8 +21,7 @@ model.compile(WeightInit.HE, LossFunctions.BINARY_CROSS_ENTROPY, new Adam(0.1), 
 ```
 
 ### 3️⃣ Train the Model
-
-After, we need a data set to train the model on.
+To train the model we need some data, for the XOR we can generate it:
 
 ```java
 DataSet dataSet = new DataSet();
@@ -43,7 +41,6 @@ for (int i = 0; i < 1000; i++) {
 ```
 
 ### 4️⃣ Make Predictions and Evaluation
-
 Once trained, you can use the model to make predictions.
 
 ```java
