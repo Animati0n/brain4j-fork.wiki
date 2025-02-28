@@ -3,7 +3,7 @@ Welcome to the official **Brain4J** documentation, a machine learning framework 
 
 ### 🚀 Introduction
 Brain4J is a lightweight and flexible library for creating and training machine learning models.  
-If you are new to the project, start with the [Introduction](https://github.com/xEcho1337/brain4j/wiki/Introduction).
+If you are new to the project, start with the [introduction](https://github.com/xEcho1337/brain4j/wiki/Introduction).
 
 ### 📌 Installation
 Learn how to install Brain4J in your project by following the [installation guide](https://github.com/xEcho1337/brain4j/wiki/Installation).
@@ -23,10 +23,10 @@ Here are some useful sections of the wiki:
 - [License & Credits](https://github.com/xEcho1337/brain4j/wiki/License)
 
 ### 🔗 Useful Links
-- 📂 [GitHub Repository](https://github.com/xEcho1337/brain4j)
-- 📰 [Changelog](https://github.com/xEcho1337/brain4j/releases)
-- 🛠️ [Issue Tracker](https://github.com/xEcho1337/brain4j/issues)
-- 📢 [Contact](https://github.com/xEcho1337/brain4j/wiki/Contact)
+- [GitHub Repository](https://github.com/xEcho1337/brain4j)
+- [Changelog](https://github.com/xEcho1337/brain4j/releases)
+- [Issue Tracker](https://github.com/xEcho1337/brain4j/issues)
+- [Contact](https://github.com/xEcho1337/brain4j/wiki/Contact)
 
 ### 📢 Contribute
 Brain4J is an open-source project! If you want to contribute, check out the [Contributing Guide](https://github.com/xEcho1337/brain4j/wiki/Contributing).
