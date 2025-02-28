@@ -1,5 +1,3 @@
-## Getting Started with Brain4J
-
 This guide will walk you through the basic features of **Brain4J**, from setting up your first model to making predictions.
 
 ### 🏗️ Creating Your First Model
