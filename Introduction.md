@@ -1,4 +1,4 @@
-Welcome to **Brain4J**, a powerful and lightweight machine learning framework for Java!
+Welcome to **Brain4J**, a powerful and lightweight machine learning framework for Java.
 
 ### 🤔 What is Brain4J?
 
