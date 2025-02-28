@@ -47,7 +47,7 @@ Add this to your pom.xml:
 </dependencies>
 ```
 
-Replace latest-version with the most recent release (2.5.3-pre3 as of 09/02/25)
+Replace latest-version with the most recent release (2.5.4 as of 28/02/25)
 
 ### 📚 Next Steps
 
