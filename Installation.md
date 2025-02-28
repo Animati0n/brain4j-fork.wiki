@@ -1,7 +1,3 @@
-## Installing Brain4J
-
-This guide will walk you through installing Brain4J in your Java project.
-
 ### 📦 Requirements
 
 Before installing Brain4J, make sure you have:
