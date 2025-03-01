@@ -76,6 +76,6 @@ private static class ExampleListener extends TrainListener {
 trainer.addListener(new ExampleListener());
 ```
 
-## 🔥 Next Steps
+## 📚 Next Steps
 
 - Use cases: Check out [[Examples & Use Cases]]
