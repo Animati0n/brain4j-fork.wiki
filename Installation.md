@@ -47,4 +47,4 @@ Replace latest-version with the most recent release (2.5.4 as of 28/02/25)
 
 ## 📚 Next Steps
 
-- Learn the Basics: Follow the [Getting Started Guide](https://github.com/xEcho1337/brain4j/wiki/Getting-Started).
+- Learn the Basics: Follow the [[Getting Started]] guide.
