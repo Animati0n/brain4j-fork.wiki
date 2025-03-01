@@ -78,6 +78,4 @@ trainer.addListener(new ExampleListener());
 
 ## 🔥 Next Steps
 
-- Learn more about **Optimizers and Activation Functions** in [Optimization Guide](https://github.com/xEcho1337/brain4j/wiki/Optimization-Guide).
-- Experiment with **Custom Layers and Loss Functions**.
-
+- Use cases: Check out [[Use-Cases]]
