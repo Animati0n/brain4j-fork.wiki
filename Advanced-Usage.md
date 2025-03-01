@@ -78,4 +78,4 @@ trainer.addListener(new ExampleListener());
 
 ## 🔥 Next Steps
 
-- Use cases: Check out [[Use-Cases]]
+- Use cases: Check out [[Examples & Use Cases]]
