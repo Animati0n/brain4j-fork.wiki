@@ -53,7 +53,10 @@ fullData.shuffle();
 
 ```java
 SmartTrainer trainer = new SmartTrainer(0.95, 5); // Learning rate decay 0.95, evaluate every 5 epochs
-trainer.start(model, fullData, 0.01, 0.001); // Train until loss < 0.01 or tolerance exceeded
+
+// Train until loss < 0.01, also if the difference between the current loss and
+// the last loss exceeds the tollerance (0.001 here), the learning rate is decreased
+trainer.start(model, fullData, 0.01, 0.001);
 ```
 
 ### 🔹 Training for a Fixed Number of Epochs
