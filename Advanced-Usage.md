@@ -69,7 +69,7 @@ trainer.startFor(model, fullData, 1000); // Train for 1000 epochs
 You can add listeners to track the training process in real time.
 
 ```java
-private static class ExampleListener extends TrainListener {
+private static class ExampleListener extends TrainListener<DataRow> {
 
     @Override
     public void onEvaluated(DataSet<DataRow> dataSet, int epoch, double loss, long took) {
