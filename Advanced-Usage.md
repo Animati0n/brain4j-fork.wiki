@@ -1,4 +1,4 @@
-"This guide dives deeper into **Brain4J**, focusing on how to work efficiently with datasets, advanced training techniques, and utilizing GPU acceleration.
+This guide dives deeper into **Brain4J**, focusing on how to work efficiently with datasets, advanced training techniques, and utilizing GPU acceleration.
 
 ## 📊 Working with DataSet
 
@@ -195,4 +195,4 @@ TensorGPU.releaseGPUResources();
 
 ## 📚 Next Steps
 
-- Use cases: Check out [[Examples & Use Cases]]"
+- Use cases: Check out [[Examples & Use Cases]]
