@@ -1,5 +1,3 @@
-# License and Credit
-
 ## License
 
 This project is licensed under the Apache 2.0 License - see the [LICENSE](https://github.com/xEcho1337/brain4j/blob/main/LICENSE) file for details.
