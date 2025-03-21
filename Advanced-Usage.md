@@ -149,50 +149,6 @@ Tensor reshaped = tensor.reshape(3, 4);
 Tensor transposed = matrix.transpose();
 ```
 
-### 🔹 Example: XOR Neural Network with GPU
-
-Here's a simple example of training an XOR neural network with GPU acceleration:
-
-```java
-// Enable GPU acceleration if available
-TensorFactory.useGPUIfAvailable();
-
-// Define network architecture
-int inputSize = 2;
-int hiddenSize = 3;
-int outputSize = 1;
-
-// Prepare data
-Tensor[] inputs = {
-    TensorFactory.vector(0, 0),
-    TensorFactory.vector(0, 1),
-    TensorFactory.vector(1, 0),
-    TensorFactory.vector(1, 1)
-};
-
-Tensor[] labels = {
-    TensorFactory.vector(0),
-    TensorFactory.vector(1),
-    TensorFactory.vector(1),
-    TensorFactory.vector(0)
-};
-
-// Initialize weights
-Tensor W1 = TensorFactory.randn(0.0, 0.5, hiddenSize, inputSize);
-Tensor b1 = TensorFactory.zeros(hiddenSize);
-Tensor W2 = TensorFactory.randn(0.0, 0.5, outputSize, hiddenSize);
-Tensor b2 = TensorFactory.zeros(outputSize);
-
-// Training loop
-double learningRate = 0.1;
-for (int epoch = 0; epoch < 10000; epoch++) {
-    // you may check the full source code in the tests package
-}
-
-// Release GPU resources when done
-TensorGPU.releaseGPUResources();
-```
-
 ## 📚 Next Steps
 
 - Use cases: Check out [[Examples & Use Cases]]
